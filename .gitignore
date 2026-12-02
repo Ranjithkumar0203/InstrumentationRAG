@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.log
+*.sqlite
+backend/data/
+data/incoming/*
+data/accepted/*
+data/rejected/*
+data/review/*
+!data/**/.gitkeep
